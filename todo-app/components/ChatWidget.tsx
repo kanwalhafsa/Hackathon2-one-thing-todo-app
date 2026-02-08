@@ -8,6 +8,8 @@ interface Message {
     content: string;
 }
 
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8001';
+
 export default function ChatWidget() {
     const [isOpen, setIsOpen] = useState(false);
     const [messages, setMessages] = useState<Message[]>([]);
@@ -33,7 +35,7 @@ export default function ChatWidget() {
 
         try {
             const token = localStorage.getItem('token');
-            const res = await fetch('http://127.0.0.1:8001/chat', {
+            const res = await fetch(`${API_BASE}/chat`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
