@@ -1,0 +1,136 @@
+.container {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 1.1rem;
+}
+
+.filterBar {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.filterBtn {
+    background: white;
+    border: 1px solid #eee;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #555;
+    transition: all 0.2s;
+}
+
+.filterBtnActive {
+    background: #2c3e50;
+    color: white;
+    border-color: #2c3e50;
+}
+
+.taskList {
+    list-style: none;
+    padding: 0;
+}
+
+.taskItem {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    transition: transform 0.2s;
+}
+
+.taskItem:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+.taskItemDone {
+    opacity: 0.6;
+    background: #f8f9fa;
+}
+
+.taskContent {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.priorityBadge {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badgeHigh {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.badgeMedium {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.badgeLow {
+    background: #f1f8e9;
+    color: #558b2f;
+}
+
+.taskText {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #2d3436;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.actionBtn {
+    border: none;
+    background: #f1f2f6;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.actionBtn:hover {
+    background: #e1e2e6;
+}
+
+.deleteBtn:hover {
+    background: #ffebee;
+    color: #c62828;
+}

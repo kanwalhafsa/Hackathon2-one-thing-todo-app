@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*
+
+# Next.js
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+database.db
+
+# Misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+.claude/
+.specify/memory/
+history/prompts/
+brain/

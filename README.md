@@ -17,3 +17,11 @@ A Python console application designed to help you focus on what matters most. It
 
 ## Note for Vercel
 This is a console-based application. To deploy on Vercel, it needs to be converted to a Web API (e.g., using FastAPI).
+
+## Updating the Repository
+To push new changes to GitHub, run these commands:
+```bash
+git add .
+git commit -m "Your commit message here"
+git push origin main
+```

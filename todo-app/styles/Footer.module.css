@@ -1,0 +1,50 @@
+.footer {
+    background: #020617;
+    /* Solid Darkest Slate */
+    padding: 5rem 2rem 2rem;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    /* First column wider */
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 4rem;
+}
+
+.column h4 {
+    color: white;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column li {
+    margin-bottom: 0.8rem;
+}
+
+.column a {
+    transition: color 0.2s;
+}
+
+.column a:hover {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #1e293b;
+    font-size: 0.85rem;
+}
